@@ -1,0 +1,283 @@
+.content-drivers{
+    margin: 200px auto;
+    width: 90%;
+}
+
+.content-drivers h1{
+    text-align: center;
+    margin-bottom: 150px;
+    font-size: 5rem;
+    color: whitesmoke;
+    text-shadow: 4px 4px 10px black;
+}
+
+.drivers{
+    display: grid;
+    grid-template-areas: 
+    " t1 t1 t1 t1 t2 t2 t2 t2"
+    " t1 t1 t1 t1 t2 t2 t2 t2"
+    " t3 t3 t3 t3 t4 t4 t4 t4"
+    " t3 t3 t3 t3 t4 t4 t4 t4"
+    " t5 t5 t5 t5 t6 t6 t6 t6"
+    " t5 t5 t5 t5 t6 t6 t6 t6"
+    " t7 t7 t7 t7 t8 t8 t8 t8"
+    " t7 t7 t7 t7 t8 t8 t8 t8"
+    " t9 t9 t9 t9 t10 t10 t10 t10"
+    " t9 t9 t9 t9 t10 t10 t10 t10";
+    gap: 100px;
+    border: solid 5px rgb(7, 7, 54);
+    border-radius: 10px;
+    background-color: rgba(245, 245, 245, 0.185);
+    align-items: center;
+    text-align: center;
+    padding: 50px ;
+}
+
+.drivers-team1 {
+    grid-area: t1;
+    background-color: orange;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.drivers-team2{
+    grid-area: t2;
+    background-color: rgb(1, 199, 199);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team3{
+    grid-area: t3;
+    background-color: red;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team4{
+    grid-area: t4;
+    background-color: rgb(35, 105, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team5{
+    grid-area: t5;
+    background-color: rgb(17, 0, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team6{
+    grid-area: t6;
+    background-color: rgb(0, 162, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team7{
+    grid-area: t7;
+    background-color: teal;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team8{
+    grid-area: t8;
+    background-color: lime;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team9{
+    grid-area: t9;
+    background-color: gray;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.drivers-team10{
+    grid-area: t10;
+    background-color: rgb(97, 179, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.drivers h3{
+    font-size: 1.2rem;
+    color: whitesmoke;
+    text-shadow: 5px 4px 20px black;
+}
+
+.driver1 img, .driver2 img{
+    height: 300px;
+    width: auto;
+}
+
+.content-drivers table, tr, td, th{
+    
+    margin: 100px auto;
+    border: black 2px solid;
+    font-weight: bold;
+}
+
+.content-drivers td{
+    color: rgb(4, 28, 134);
+}
+
+.content-drivers th, td{
+    background-color: rgba(245, 245, 245, 0.473);
+    padding: 5px 10px;
+    text-align: center;
+}
+
+.content-drivers table{
+    width: 60%;
+    background-color: rgb(7, 7, 54);
+}
+
+/*Pentru telefon*/
+@media screen and (max-width: 767px) {
+    .content-drivers{
+        margin: 200px auto;
+        width: 90%;
+    }
+
+    .content-drivers h1{
+        text-align: center;
+        margin-bottom: 150px;
+        font-size: 3rem;
+        color: whitesmoke;
+        text-shadow: 4px 4px 10px black;
+    }
+
+    .drivers{
+        display: grid;
+        grid-template-areas: 
+        "t1 t1 t1 t1"
+        "t2 t2 t2 t2"
+        "t3 t3 t3 t3"
+        "t4 t4 t4 t4"
+        "t5 t5 t5 t5"
+        "t6 t6 t6 t6"
+        "t7 t7 t7 t7"
+        "t8 t8 t8 t8"
+        "t9 t9 t9 t9"
+        "t10 t10 t10 t10";
+        gap: 100px;
+        padding: 50px 5px;
+    }
+
+    .drivers h3{
+        font-size: 1.1rem;
+    }
+
+    .content-drivers table, tr, td, th{
+        margin: 100px auto;
+        border: black 2px solid;
+        font-weight: bold;
+        font-size: 0.8rem;
+    }
+
+    .content-drivers td{
+        color: rgb(4, 28, 134);
+    }
+
+    .content-drivers th, td{
+        background-color: rgba(245, 245, 245, 0.473);
+        padding: 5px 10px;
+        text-align: center;
+    }
+
+    .content-drivers table{
+        max-width: 500px;
+        background-color: rgb(7, 7, 54);
+    }
+}
+
+/*Pentru tableta*/
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .content-drivers{
+        margin: 200px auto;
+        width: 90%;
+    }
+
+    .content-drivers h1{
+        text-align: center;
+        margin-bottom: 150px;
+        font-size: 4rem;
+        color: whitesmoke;
+        text-shadow: 4px 4px 10px black;
+    }
+
+    .drivers{
+        display: grid;
+        grid-template-areas: 
+        "t1 t1 t1 t1"
+        "t2 t2 t2 t2"
+        "t3 t3 t3 t3"
+        "t4 t4 t4 t4"
+        "t5 t5 t5 t5"
+        "t6 t6 t6 t6"
+        "t7 t7 t7 t7"
+        "t8 t8 t8 t8"
+        "t9 t9 t9 t9"
+        "t10 t10 t10 t10";
+        gap: 100px;
+        padding: 50px 90px;
+    }
+
+    .drivers h3{
+        font-size: 1.1rem;
+    }
+
+    .content-drivers table, tr, td, th{
+        margin: 100px auto;
+        border: black 2px solid;
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+    .content-drivers td{
+        color: rgb(4, 28, 134);
+    }
+
+    .content-drivers th, td{
+        background-color: rgba(245, 245, 245, 0.473);
+        padding: 5px 10px;
+        text-align: center;
+    }
+
+    .content-drivers table{
+        max-width: 900px;
+        background-color: rgb(7, 7, 54);
+    }
+}

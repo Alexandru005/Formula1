@@ -1,0 +1,103 @@
+.footer{
+    margin-top: auto;
+    height: 200px;
+    min-height: fit-content;
+    margin-top: auto;
+    padding: 0px;
+    background-color: rgb(7, 7, 54);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.footer h3{
+    color: whitesmoke;
+    margin: 0;
+    padding: 0;
+}
+
+.footer ul{
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.footer ul li{
+    margin: 0 30px;
+    padding: 0;
+
+
+}
+
+.footer ul li a{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-style: none;
+    color: whitesmoke;
+}
+
+.footer ul li a p{
+    margin: 0;
+    padding: 0;
+    font-size: 0.9rem;
+}
+
+.footer ul li a img{
+    margin: 0;
+    padding: 0;
+    width: 40px;
+    height: auto;
+}
+
+.footer ul li a:hover{
+    color: rgb(206, 205, 205);
+}
+
+/*Pentru telefon*/
+@media screen and (max-width: 767px) {
+    .footer{
+        height: 150px;
+    }
+
+    .footer h3{
+        font-size: 1.2rem;
+    }
+
+    .footer ul li{
+        margin: 0 30px;
+    }
+
+    .footer ul li a p{
+        font-size: 0.7rem;
+    }
+
+    .footer ul li a img{
+        width: 30px;
+        height: auto;
+    }
+}
+
+/*Pentru tableta*/
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    nav{
+        padding: 0px 10px;
+    }
+
+    nav img{
+        width: 70px;
+        height: auto;
+    }
+
+    nav ul li{
+        margin-right: 15px;
+        font-size: 1.3rem;
+    }
+}

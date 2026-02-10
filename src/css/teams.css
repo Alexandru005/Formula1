@@ -1,0 +1,352 @@
+.content-team{
+    margin: 200px auto;
+    width: 90%;
+}
+
+.content-team .title{
+    text-align: center;
+    margin-bottom: 150px;
+    font-size: 5rem;
+    color: whitesmoke;
+    text-shadow: 4px 4px 10px black;
+}
+
+.teams{
+    display: grid;
+    grid-template-areas: 
+    " t1 t1 t1 t1 t2 t2 t2 t2"
+    " t1 t1 t1 t1 t2 t2 t2 t2"
+    " t3 t3 t3 t3 t4 t4 t4 t4"
+    " t3 t3 t3 t3 t4 t4 t4 t4"
+    " t5 t5 t5 t5 t6 t6 t6 t6"
+    " t5 t5 t5 t5 t6 t6 t6 t6"
+    " t7 t7 t7 t7 t8 t8 t8 t8"
+    " t7 t7 t7 t7 t8 t8 t8 t8"
+    " t9 t9 t9 t9 t10 t10 t10 t10"
+    " t9 t9 t9 t9 t10 t10 t10 t10";
+    gap: 100px;
+    border: solid 5px rgb(7, 7, 54);
+    border-radius: 10px;
+    background-color: rgba(245, 245, 245, 0.185);
+    align-items: center;
+    text-align: center;
+    padding: 50px ;
+}
+
+.teams img{
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.teams h3{
+    font-weight: bold;
+    font-size: 1.7rem;
+}
+
+.teams p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 1.2rem;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+}
+
+.team1 {
+    grid-area: t1;
+    background-color: orange;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+}
+
+.car-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.team1:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+
+.team2{
+    grid-area: t2;
+    background-color: rgb(1, 199, 199);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team2:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team3{
+    grid-area: t3;
+    background-color: red;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team3:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team4{
+    grid-area: t4;
+    background-color: rgb(35, 105, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team4:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team5{
+    grid-area: t5;
+    background-color: rgb(17, 0, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team5:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team6{
+    grid-area: t6;
+    background-color: rgb(0, 162, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team6:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team7{
+    grid-area: t7;
+    background-color: teal;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team7:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team8{
+    grid-area: t8;
+    background-color: lime;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team8:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team9{
+    grid-area: t9;
+    background-color: gray;
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team9:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.team10{
+    grid-area: t10;
+    background-color: rgb(97, 179, 255);
+    border-radius: 10px;
+    border: solid 2px rgb(7, 7, 54);
+    position: relative;
+    overflow: hidden;
+
+}
+
+.team10:hover p {
+    opacity: 1;
+    visibility: visible;
+    font-size: 1.8rem;
+    background-color: rgba(0, 0, 0, 0.5);
+    text-shadow: 5px 5px 3px black;
+}
+
+.content-team table, tr, td, th{
+    
+    margin: 100px auto;
+    border: black 2px solid;
+    font-weight: bold;
+}
+
+.content-team td{
+    color: rgb(4, 28, 134);
+}
+
+.content-team th, td{
+    background-color: rgba(245, 245, 245, 0.473);
+    padding: 5px 10px;
+    text-align: center;
+}
+
+.content-team table{
+    width: 60%;
+    background-color: rgb(7, 7, 54);
+}
+
+/*Pentru telefon*/
+@media screen and (max-width: 767px) {
+    .content-team{
+        margin: 200px auto;
+        width: 90%;
+    }
+
+    .content-team .title{
+        margin-bottom: 150px;
+        font-size: 3rem;
+        color: whitesmoke;
+        text-shadow: 4px 4px 10px black;
+    }
+
+    .teams{
+        display: grid;
+        grid-template-areas: 
+        "t1 t1 t1 t1"
+        "t2 t2 t2 t2"
+        "t3 t3 t3 t3"
+        "t4 t4 t4 t4"
+        "t5 t5 t5 t5"
+        "t6 t6 t6 t6"
+        "t7 t7 t7 t7"
+        "t8 t8 t8 t8"
+        "t9 t9 t9 t9"
+        "t10 t10 t10 t10";
+        gap: 100px;
+        border: solid 5px rgb(7, 7, 54);
+        padding: 50px 5px;
+    }
+
+    .teams img{
+        width: 250px;
+    }
+
+    .teams h3{
+        font-weight: bold;
+        font-size: 1.7rem;
+    }
+
+}
+
+/*Pentru tableta*/
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .content-team{
+        margin: 200px auto;
+        width: 90%;
+    }
+
+    .content-team .title{
+        margin-bottom: 150px;
+        font-size: 4rem;
+        color: whitesmoke;
+        text-shadow: 4px 4px 10px black;
+    }
+
+    .teams{
+        display: grid;
+        grid-template-areas: 
+        "t1 t1 t1 t1"
+        "t2 t2 t2 t2"
+        "t3 t3 t3 t3"
+        "t4 t4 t4 t4"
+        "t5 t5 t5 t5"
+        "t6 t6 t6 t6"
+        "t7 t7 t7 t7"
+        "t8 t8 t8 t8"
+        "t9 t9 t9 t9"
+        "t10 t10 t10 t10";
+        gap: 100px;
+        border: solid 5px rgb(7, 7, 54);
+        padding: 50px 100px;
+    }
+
+    .teams img{
+        width: 400px;
+    }
+
+    .teams h3{
+        font-weight: bold;
+        font-size: 1.8rem;
+    }
+}

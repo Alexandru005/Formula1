@@ -1,0 +1,87 @@
+/*Pentru laptop - PC*/
+nav{
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10px;
+    background-color: rgb(7, 7, 54);
+    position: fixed;   
+    top: 0;            
+    width: 100%;       
+    z-index: 1000; 
+}
+
+nav img{
+    margin: 0;
+    width: 150px;
+    height: auto;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+nav ul li{
+    margin-right: 30px;
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-style: none;
+    color: whitesmoke;
+}
+
+nav ul li a{
+    display: inline-block;
+    text-decoration: none;
+    font-style: none;
+    color: whitesmoke;
+    transition: transform 0.2s;
+}
+
+nav ul li a:hover{
+    transform: scale(1.1);
+    color: rgb(209, 209, 209);
+}
+
+/*Pentru telefon*/
+@media screen and (max-width: 767px) {
+    nav{
+        padding: 0px 5px;
+    }
+
+    nav ul{
+        margin-right: 5px;
+    }
+
+    nav img{
+        width: 40px;
+        height: auto;
+    }
+
+    nav ul li{
+        margin-right: 10px;
+        font-size: 0.7rem;
+    }
+}
+
+/*Pentru tableta*/
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    nav{
+        padding: 0px 10px;
+    }
+
+    nav img{
+        width: 70px;
+        height: auto;
+    }
+
+    nav ul{
+        margin-right: 15px;
+    }
+
+    nav ul li{
+        margin-right: 15px;
+        font-size: 1.3rem;
+    }
+}

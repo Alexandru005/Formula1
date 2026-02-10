@@ -1,0 +1,216 @@
+.content-user{
+    width: 90%;
+    margin: 200px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-user h2{
+    text-align: center;
+    margin-bottom: 200px;
+    font-size: 5rem;
+    color: whitesmoke;
+    text-shadow: 4px 4px 10px black;
+}
+
+.news, .review, .others-review{
+    margin: 50px 0;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px black;
+    padding: 20px 20px;
+}
+
+.news form{
+    padding: 0;
+    margin: 0;
+}
+
+.news form h3, .review form h3, .others-review form h3, .others-review h3{
+    padding: 0;
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+}
+
+.news form button, .review form button{
+    margin: 10px 20px 0px 0px;
+}
+
+.review textarea{
+    min-width: 600px;
+    min-height: 150px;
+    max-width: 600px;
+    max-height: 150px;
+    font-size: 1.1rem;
+}
+
+.others-review ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.others-review ul li{
+    background-color: rgba(219, 219, 219, 0.411);
+    border: solid 2px rgb(7, 7, 54);
+    border-radius: 20px;
+    padding: 20px 50px;
+    width: 80%;
+    margin: 20px 0
+}
+
+.others-review ul li h4{
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.others-review ul li p{
+    margin: 0;
+}
+
+
+/*Pentru telefon*/
+@media screen and (max-width: 767px) {
+    .content-user{
+        width: 90%;
+        margin: 200px auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .content-user h2{
+        text-align: center;
+        margin-bottom: 200px;
+        font-size: 3rem;
+        color: whitesmoke;
+        text-shadow: 4px 4px 10px black;
+    }
+
+    .news, .review, .others-review{
+        margin: 50px 0;
+        background-color: whitesmoke;
+        border-radius: 20px;
+        box-shadow: 5px 5px 10px black;
+        padding: 20px 20px;
+    }
+
+    .news form{
+        padding: 0;
+        margin: 0;
+    }
+
+    .news form label{
+        font-size: 1rem;
+    }
+
+
+    .news form h3, .review form h3, .others-review form h3, .others-review h3{
+        padding: 0;
+        margin: 0;
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+    }
+
+    .news form button, .review form button{
+        margin: 10px 20px 0px 0px;
+        font-size: 1rem;
+    }
+
+    .review textarea{
+        min-width: 250px;
+        min-height: 150px;
+        max-width: 250px;
+        max-height: 150px;
+        font-size: 0.8rem;
+    }
+
+    .others-review ul{
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .others-review ul li{
+        background-color: rgba(219, 219, 219, 0.411);
+        border: solid 2px rgb(7, 7, 54);
+        border-radius: 20px;
+        padding: 20px 30px;
+        margin: 20px 0;
+        font-size: 1rem;
+    }
+}
+
+/*Pentru tableta*/
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+.content-user{
+    width: 90%;
+    margin: 200px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-user h2{
+    text-align: center;
+    margin-bottom: 200px;
+    font-size: 5rem;
+    color: whitesmoke;
+    text-shadow: 4px 4px 10px black;
+}
+
+.news, .review, .others-review{
+    margin: 50px 0;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px black;
+    padding: 20px 20px;
+}
+
+.news form{
+    padding: 0;
+    margin: 0;
+}
+
+.news form h3, .review form h3, .others-review form h3, .others-review h3{
+    padding: 0;
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+}
+
+.news form button, .review form button{
+    margin: 10px 20px 0px 0px;
+}
+
+.review textarea{
+    min-width: 600px;
+    min-height: 150px;
+    max-width: 600px;
+    max-height: 150px;
+    font-size: 1.1rem;
+}
+
+.others-review ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.others-review ul li{
+    background-color: rgba(219, 219, 219, 0.411);
+    border: solid 2px rgb(7, 7, 54);
+    border-radius: 20px;
+    padding: 20px 50px;
+    width: 80%;
+    margin: 20px 0
+}
+
+.others-review ul li h4{
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.others-review ul li p{
+    margin: 0;
+}
+}
